@@ -7,6 +7,6 @@ export default defineAppConfig({
   },
   site: {
     title: 'Rocket PMS',
-    repository: 'https://github.com/fayouz/rocket-pms',
+    repository: 'https://github.com/loussatech/rocket-pms',
   },
 })

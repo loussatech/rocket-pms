@@ -1,6 +1,6 @@
 # Rocket PMS
 
-Gestion de locations courte durée (logements, réservations Lodgify), **application métier** Rocket (pas une brique de rocket-middlewares), cliente de **Rocket Place** (`../rocket-place`, serveur : ne pas le modifier depuis ici) pour tout le physique : serrures et accès, domotique, documents, stock. Socle commun : [rocket-core](https://github.com/fayouz/rocket-core) (bundle Symfony `rocket/core-bundle` + layer Nuxt `@rocket/core`), à lire avant de modifier les comptes, le SSO, les applications, le tableau de bord ou la mise en page : ce code n'est pas ici. Issu de LoussaHousing (Nuxt + SQLite), qui deviendra un client de cette API.
+Gestion de locations courte durée (logements, réservations Lodgify), **application métier** Rocket (pas une brique de rocket-middlewares), cliente de **Rocket Place** (`../rocket-place`, serveur : ne pas le modifier depuis ici) pour tout le physique : serrures et accès, domotique, documents, stock. Socle commun : [rocket-core](https://github.com/loussatech/rocket-core) (bundle Symfony `rocket/core-bundle` + layer Nuxt `@rocket/core`), à lire avant de modifier les comptes, le SSO, les applications, le tableau de bord ou la mise en page : ce code n'est pas ici. Issu de LoussaHousing (Nuxt + SQLite), qui deviendra un client de cette API.
 
 ## Repères
 - `app_id` `pms`, jetons d'application `rpm_…`, ports front 3700 · api 8700 · docs 3701.

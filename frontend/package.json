@@ -12,8 +12,8 @@
   },
   "dependencies": {
     "@nuxt/ui": "^4.11.2",
-    "@rocket/core": "github:fayouz/rocket-core#semver:^0.3.1",
-    "@rocket/file-explorer": "github:fayouz/rocket-file-explorer#semver:^0.2.0",
+    "@rocket/core": "github:loussatech/rocket-core#semver:^0.3.1",
+    "@rocket/file-explorer": "github:loussatech/rocket-file-explorer#semver:^0.2.0",
     "nuxt": "^4.5.2",
     "tailwindcss": "^4.3.3",
     "uqr": "^0.1.3"
