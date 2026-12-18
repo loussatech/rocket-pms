@@ -1,5 +1,5 @@
 parameters:
-    env(UPDATE_REPOSITORY): 'fayouz/rocket-pms'
+    env(UPDATE_REPOSITORY): 'loussatech/rocket-pms'
     env(PMS_TIMEZONE): 'Europe/Paris'
     env(ROCKET_PLACE_URL): ''
     env(ROCKET_PLACE_FRONT_URL): ''

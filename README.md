@@ -1,6 +1,6 @@
 # Rocket PMS
 
-Gestion de locations courte durée (Property Management System) : **logements**, **réservations Lodgify** (liste façon boîte mail, conversation avec le voyageur et réponse, valeur et détail du prix), **serrures, domotique, documents et stock** de chaque logement via [Rocket Place](https://github.com/fayouz/rocket-place) (codes clavier par séjour), **timeline** et **tableau de bord**. Application métier Rocket, sur le socle [rocket-core](https://github.com/fayouz/rocket-core).
+Gestion de locations courte durée (Property Management System) : **logements**, **réservations Lodgify** (liste façon boîte mail, conversation avec le voyageur et réponse, valeur et détail du prix), **serrures, domotique, documents et stock** de chaque logement via [Rocket Place](https://github.com/loussatech/rocket-place) (codes clavier par séjour), **timeline** et **tableau de bord**. Application métier Rocket, sur le socle [rocket-core](https://github.com/loussatech/rocket-core).
 
 | Dossier | Stack |
 |---|---|
@@ -86,8 +86,8 @@ Publiées par la CI (workflow réutilisable `docker-images.yml` de rocket-core) 
 
 | Image | Contenu |
 | --- | --- |
-| `ghcr.io/fayouz/rocket-pms-api` | API Symfony + worker (FrankenPHP Alpine, `composer --no-dev`, opcache, cible `prod` de `backend/Dockerfile`) |
-| `ghcr.io/fayouz/rocket-pms-front` | Front Nuxt (`.output` seul, `node:22-alpine`, utilisateur `node`, cible `prod` de `frontend/Dockerfile`) |
+| `ghcr.io/loussatech/rocket-pms-api` | API Symfony + worker (FrankenPHP Alpine, `composer --no-dev`, opcache, cible `prod` de `backend/Dockerfile`) |
+| `ghcr.io/loussatech/rocket-pms-front` | Front Nuxt (`.output` seul, `node:22-alpine`, utilisateur `node`, cible `prod` de `frontend/Dockerfile`) |
 
 - Tags : `vX.Y.Z`, `X.Y.Z`, `X.Y`, `latest` (dernier tag) et `sha-<commit>` ; multi-arch `linux/amd64` + `linux/arm64` ; labels OCI (source, version, révision), SBOM et provenance.
 - Sur les PR et branches : build `linux/amd64` de validation + tests de fumée, jamais poussé.
